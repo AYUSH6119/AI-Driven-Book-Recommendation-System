@@ -1,0 +1,74 @@
+[2025-10-05 00:25:26,453] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/logs/log_2025-10-05-00-25-26.log", inode=48733160, flags=18100, id=46620282): is_created, is_file, is_xattr_mod
+[2025-10-05 00:25:26,453] fsevents - DEBUG - queue_event FileCreatedEvent(src_path='/Users/arpitverma/Book_recommendation_system/logs/log_2025-10-05-00-25-26.log', dest_path='', event_type='created', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:26,454] fsevents - DEBUG - queue_event DirModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/logs', dest_path='', event_type='modified', is_directory=True, is_synthetic=False)
+[2025-10-05 00:25:26,456] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/logs/log_2025-10-05-00-25-26.log', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:27,768] root - INFO - Model Recommendation Config: ModelRecommendationConfig(book_name_serialized_objects='artifacts/serialized_objects/book_names.pkl', book_pivot_serialized_objects='artifacts/serialized_objects/book_pivot.pkl', final_rating_serialized_objects='artifacts/serialized_objects/final_rating.pkl', trained_model_path='artifacts/trained_model/model.pkl')
+[2025-10-05 00:25:34,460] root - INFO - Model Recommendation Config: ModelRecommendationConfig(book_name_serialized_objects='artifacts/serialized_objects/book_names.pkl', book_pivot_serialized_objects='artifacts/serialized_objects/book_pivot.pkl', final_rating_serialized_objects='artifacts/serialized_objects/final_rating.pkl', trained_model_path='artifacts/trained_model/model.pkl')
+[2025-10-05 00:25:34,463] root - INFO - ====================Data Ingestion log started.==================== 
+[2025-10-05 00:25:34,464] root - INFO - Data Ingestion Config: DatasetConfig(dataset_download_url='https://github.com/arpitverma108/data/raw/refs/heads/main/archive%20(1).zip', raw_data_dir='artifacts/dataset/raw_data', ingested_dir='artifacts/dataset/ingested_data')
+[2025-10-05 00:25:34,464] root - INFO - Data Validation Config: DataValidationConfig(clean_data_dir='artifacts/dataset/clean_data', books_csv_file='artifacts/dataset/ingested_data/BX-Books.csv', ratings_csv_file='artifacts/dataset/ingested_data/BX-Book-Ratings.csv', serialized_objects_dir='artifacts/serialized_objects')
+[2025-10-05 00:25:34,464] root - INFO - Data Transformation Config: DataTransformationConfig(clean_data_file_path='artifacts/dataset/clean_data/clean_data.csv', transformed_data_dir='artifacts/dataset/transformed_data')
+[2025-10-05 00:25:34,464] root - INFO - Data Validation Config: DataValidationConfig(clean_data_dir='artifacts/dataset/clean_data', books_csv_file='artifacts/dataset/ingested_data/BX-Books.csv', ratings_csv_file='artifacts/dataset/ingested_data/BX-Book-Ratings.csv', serialized_objects_dir='artifacts/serialized_objects')
+[2025-10-05 00:25:34,464] root - INFO - Model Trainer Config: ModelTrainerConfig(transformed_data_file_dir='artifacts/dataset/transformed_data/transformed_data.pkl', trained_model_dir='artifacts/trained_model', trained_model_name='model.pkl')
+[2025-10-05 00:25:34,465] root - INFO - Downloading data from https://github.com/arpitverma108/data/raw/refs/heads/main/archive%20(1).zip into file artifacts/dataset/raw_data/archive%20(1).zip
+[2025-10-05 00:25:37,453] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/raw_data/archive%20(1).zip", inode=48595982, flags=10400, id=46620656): is_file, is_inode_meta_mod
+[2025-10-05 00:25:37,454] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/raw_data/archive%20(1).zip', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:38,403] root - INFO - Downloaded data from https://github.com/arpitverma108/data/raw/refs/heads/main/archive%20(1).zip into file artifacts/dataset/raw_data/archive%20(1).zip
+[2025-10-05 00:25:38,414] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/raw_data/archive%20(1).zip", inode=48595982, flags=11400, id=46620662): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:38,414] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Book-Ratings.csv", inode=48592615, flags=10400, id=46620665): is_file, is_inode_meta_mod
+[2025-10-05 00:25:38,415] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/raw_data/archive%20(1).zip', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:38,415] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Book-Ratings.csv', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:38,529] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Book-Ratings.csv", inode=48592615, flags=11400, id=46620668): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:38,529] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Books.csv", inode=48595992, flags=10400, id=46620671): is_file, is_inode_meta_mod
+[2025-10-05 00:25:38,529] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Book-Ratings.csv', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:38,529] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Books.csv', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:38,693] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Books.csv", inode=48595992, flags=11400, id=46620674): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:38,693] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Users.csv", inode=48595993, flags=10400, id=46620677): is_file, is_inode_meta_mod
+[2025-10-05 00:25:38,693] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Books.csv', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:38,693] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Users.csv', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:38,715] root - INFO - Extracting zip file: artifacts/dataset/raw_data/archive%20(1).zip into dir: artifacts/dataset/ingested_data
+[2025-10-05 00:25:38,715] root - INFO - ====================Data Ingestion log completed.==================== 
+
+
+[2025-10-05 00:25:38,715] root - INFO - ====================Data Validation log started.==================== 
+[2025-10-05 00:25:38,726] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Users.csv", inode=48595993, flags=11400, id=46620680): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:38,726] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/ingested_data/BX-Users.csv', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:39,788] root - INFO -  Shape of ratings data file: (1149780, 3)
+[2025-10-05 00:25:39,788] root - INFO -  Shape of books data file: (271360, 8)
+[2025-10-05 00:25:40,325] root - INFO -  Shape of the final clean dataset: (59850, 9)
+[2025-10-05 00:25:40,336] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/clean_data/clean_data.csv", inode=48595998, flags=10400, id=46620683): is_file, is_inode_meta_mod
+[2025-10-05 00:25:40,337] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/clean_data/clean_data.csv', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:40,449] root - INFO - Saved cleaned data to artifacts/dataset/clean_data
+[2025-10-05 00:25:40,459] root - INFO - Saved final_rating serialization object to artifacts/serialized_objects
+[2025-10-05 00:25:40,494] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/clean_data/clean_data.csv", inode=48595998, flags=11400, id=46620686): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:40,494] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/serialized_objects/final_rating.pkl", inode=48596000, flags=10400, id=46620689): is_file, is_inode_meta_mod
+[2025-10-05 00:25:40,494] root - INFO - ====================Data Validation log completed.==================== 
+
+
+[2025-10-05 00:25:40,494] root - INFO - ====================Data Transformation log started.==================== 
+[2025-10-05 00:25:40,494] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/clean_data/clean_data.csv', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:40,494] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/serialized_objects/final_rating.pkl', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:40,494] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/serialized_objects/final_rating.pkl", inode=48596000, flags=11400, id=46620692): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:40,494] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/serialized_objects/final_rating.pkl', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:40,567] root - INFO -  Shape of book pivot table: (742, 888)
+[2025-10-05 00:25:40,571] root - INFO - Saved pivot table data to artifacts/dataset/transformed_data
+[2025-10-05 00:25:40,572] root - INFO - Saved book_names serialization object to artifacts/serialized_objects
+[2025-10-05 00:25:40,574] root - INFO - Saved book_pivot serialization object to artifacts/serialized_objects
+[2025-10-05 00:25:40,574] root - INFO - ====================Data Transformation log completed.==================== 
+
+
+[2025-10-05 00:25:40,574] root - INFO - ====================Model Trainer log started.==================== 
+[2025-10-05 00:25:40,580] root - INFO - Saving final model to artifacts/trained_model/model.pkl
+[2025-10-05 00:25:40,580] root - INFO - ====================Model Trainer log completed.==================== 
+
+
+[2025-10-05 00:25:40,581] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/dataset/transformed_data/transformed_data.pkl", inode=48597644, flags=11400, id=46620698): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:40,581] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/serialized_objects/book_names.pkl", inode=48597645, flags=11400, id=46620704): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:40,581] root - INFO - Training completed successfully!
+[2025-10-05 00:25:40,581] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/serialized_objects/book_pivot.pkl", inode=48597646, flags=11400, id=46620710): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:40,581] fsevents - DEBUG - NativeEvent(path="/Users/arpitverma/Book_recommendation_system/artifacts/trained_model/model.pkl", inode=48701218, flags=11400, id=46620716): is_file, is_inode_meta_mod, is_modified
+[2025-10-05 00:25:40,582] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/dataset/transformed_data/transformed_data.pkl', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:40,582] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/serialized_objects/book_names.pkl', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:40,582] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/serialized_objects/book_pivot.pkl', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:40,582] fsevents - DEBUG - queue_event FileModifiedEvent(src_path='/Users/arpitverma/Book_recommendation_system/artifacts/trained_model/model.pkl', dest_path='', event_type='modified', is_directory=False, is_synthetic=False)
+[2025-10-05 00:25:46,758] root - INFO - Model Recommendation Config: ModelRecommendationConfig(book_name_serialized_objects='artifacts/serialized_objects/book_names.pkl', book_pivot_serialized_objects='artifacts/serialized_objects/book_pivot.pkl', final_rating_serialized_objects='artifacts/serialized_objects/final_rating.pkl', trained_model_path='artifacts/trained_model/model.pkl')
